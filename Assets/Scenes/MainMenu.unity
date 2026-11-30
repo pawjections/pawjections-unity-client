@@ -4220,7 +4220,7 @@ GameObject:
   - component: {fileID: 1494205531}
   - component: {fileID: 1494205532}
   m_Layer: 5
-  m_Name: License Text
+  m_Name: LicenseText
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5267,7 +5267,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1843153531}
   m_Layer: 5
-  m_Name: Title Screen
+  m_Name: TitleScreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6375,7 +6375,7 @@ GameObject:
   - component: {fileID: 3900000002}
   - component: {fileID: 3900000003}
   m_Layer: 5
-  m_Name: Version Label
+  m_Name: VersionLabel
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
