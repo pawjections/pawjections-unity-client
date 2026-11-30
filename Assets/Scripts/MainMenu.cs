@@ -26,7 +26,6 @@ public class MainMenu : MonoBehaviour
             s.SetActive(s == screen);
         }
 
-        versionLabel.gameObject.SetActive(screen == titleScreen);
         pageBackground.SetActive(screen != titleScreen);
     }
 
